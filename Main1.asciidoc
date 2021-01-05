@@ -1,3 +1,4 @@
+:library: Asciidoctor
 Welcome to the test wiki!
 include::https://github.com/opendevise/asciidoc-samples/blob/master/include.adoc[]
 END
