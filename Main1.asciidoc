@@ -1,1 +1,3 @@
 Welcome to the test wiki!
+include::included-page-test.adoc[]
+END
